@@ -1,7 +1,7 @@
 # 🚀 Mallepogula Ganesh — Portfolio
 
 A professional portfolio built with **React**, **Bootstrap 5**, **CSS3**, and **JavaScript**.
-
+  
 ---
 
 ## 📁 Project Structure
